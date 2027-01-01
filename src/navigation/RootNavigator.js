@@ -1,9 +1,15 @@
 import React from 'react';
+
 import { NavigationContainer } from '@react-navigation/native';
+
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
+
 import { useAuth } from '../context/AuthContext';
+
 import Loader from '../components/Loader';
+
 import LoginScreen from '../screens/LoginScreen';
+
 import DashboardScreen from '../screens/DashboardScreen';
 
 const Stack = createNativeStackNavigator();
