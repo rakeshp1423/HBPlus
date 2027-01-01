@@ -1,5 +1,7 @@
 import React from 'react';
+
 import { Pressable, StyleSheet, Text, View } from 'react-native';
+
 import { colors, radius } from '../theme';
 
 export default function ErrorBanner({ message, onDismiss }) {
