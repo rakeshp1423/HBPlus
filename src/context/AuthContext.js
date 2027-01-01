@@ -8,11 +8,16 @@ import React, {
   useState,
 } from 'react';
 
+
+
 import { onAuthStateChanged, signOut } from 'firebase/auth';
 
 import { auth } from '../services/firebase';
+
 import { useGoogleSignIn } from '../services/googleSignIn';
+
 import { syncUserProfile } from '../services/userService';
+
 import { isAllowedEmail } from '../utils/domain';
 import { DOMAIN_ERROR_MESSAGE } from '../config/env';
 
